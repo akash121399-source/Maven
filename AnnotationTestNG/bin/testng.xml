@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ActiTimeSuite">
+
+    <test name="CustomerTest">
+        <classes>
+            <class name="tests.TC_001_Customer"/>
+        </classes>
+    </test>
+
+    <test name="WorkTypeTest">
+        <classes>
+            <class name="tests.TC_002_WorkType"/>
+        </classes>
+    </test>
+
+    <test name="UserTest">
+        <classes>
+            <class name="tests.TC_003_User"/>
+        </classes>
+    </test>
+
+</suite>

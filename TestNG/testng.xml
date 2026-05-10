@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Automation Suite">
+
+    <test name="All Test Cases">
+        <classes>
+            <class name="pages.TC_001"/>
+            <class name="pages.TC_002"/>
+            <class name="pages.TC_003"/>
+            <class name="pages.TC_004"/>
+        </classes>
+    </test>
+
+</suite>

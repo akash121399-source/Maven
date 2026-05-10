@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Heart Like Button</title>
+</head>
+<body>
+
+<h2>Click the Heart ❤️</h2>
+
+<svg width="120" height="120" viewBox="0 0 24 24" class="svgheart">
+  <path
+        d="M12 21s-6.7-4.6-9.4-7.3C.9 12 .9 9 2.6 7.3c1.7-1.7 4.7-1.7 6.4 0L12 10l3-2.7c1.7-1.7 4.7-1.7 6.4 0 1.7 1.7 1.7 4.7 0 6.4C18.7 16.4 12 21 12 21z"
+        fill="gray">
+  </path>
+</svg>
+
+<p id="status">Not Liked</p>
+
+<script>
+  const heart = document.querySelector("svg path");
+  const status = document.getElementById("status");
+
+  let liked = false;
+
+  heart.addEventListener("click", () => {
+    liked = !liked;
+
+    if (liked) {
+      heart.setAttribute("fill", "red");
+      status.innerText = "Liked ❤️";
+    } else {
+      heart.setAttribute("fill", "gray");
+      status.innerText = "Not Liked";
+    }
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[customer]]>
+    </line>
+    <line>
+      <![CDATA[customer]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-05-07T19:33:56 IST" name="Default suite" finished-at="2026-05-07T19:34:36 IST" duration-ms="40035">
+    <groups>
+    </groups>
+    <test started-at="2026-05-07T19:33:56 IST" name="Default test" finished-at="2026-05-07T19:34:36 IST" duration-ms="40035">
+      <class name="tests.TC_1CreateCustomer">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.TC_1CreateCustomer@7dcf94f8]" started-at="2026-05-07T19:33:56 IST" name="setup" finished-at="2026-05-07T19:34:08 IST" duration-ms="11481" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="createCustomer()[pri:0, instance:tests.TC_1CreateCustomer@7dcf94f8]" started-at="2026-05-07T19:34:08 IST" name="createCustomer" finished-at="2026-05-07T19:34:08 IST" duration-ms="28" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[customer]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createCustomer -->
+        <test-method signature="deleteCustomer()[pri:0, instance:tests.TC_1CreateCustomer@7dcf94f8]" started-at="2026-05-07T19:34:08 IST" name="deleteCustomer" finished-at="2026-05-07T19:34:08 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[customer]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteCustomer -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.TC_1CreateCustomer@7dcf94f8]" started-at="2026-05-07T19:34:08 IST" name="teardown" finished-at="2026-05-07T19:34:36 IST" duration-ms="28413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.TC_1CreateCustomer -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

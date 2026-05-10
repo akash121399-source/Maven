@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SVG Practice Page</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(5, 100px);
+      gap: 20px;
+      justify-content: center;
+      margin-top: 50px;
+    }
+
+    svg {
+      cursor: pointer;
+      border: 1px solid black;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>SVG Icons - Click Any</h2>
+
+<div class="container">
+
+  <!-- 10 SVG Icons -->
+  <svg width="60" height="60"><circle cx="30" cy="30" r="20" fill="red" data-name="circle1"/></svg>
+
+  <svg width="60" height="60"><rect x="10" y="10" width="40" height="40" fill="blue" data-name="square1"/></svg>
+
+  <svg width="60" height="60"><circle cx="30" cy="30" r="20" fill="green" data-name="circle2"/></svg>
+
+  <svg width="60" height="60"><rect x="10" y="10" width="40" height="40" fill="yellow" data-name="square2"/></svg>
+
+  <svg width="60" height="60"><circle cx="30" cy="30" r="20" fill="orange" data-name="circle3"/></svg>
+
+  <svg width="60" height="60"><rect x="10" y="10" width="40" height="40" fill="purple" data-name="square3"/></svg>
+
+  <svg width="60" height="60"><circle cx="30" cy="30" r="20" fill="pink" data-name="circle4"/></svg>
+
+  <svg width="60" height="60"><rect x="10" y="10" width="40" height="40" fill="cyan" data-name="square4"/></svg>
+
+  <svg width="60" height="60"><circle cx="30" cy="30" r="20" fill="brown" data-name="circle5"/></svg>
+
+  <svg width="60" height="60"><rect x="10" y="10" width="40" height="40" fill="black" data-name="square5"/></svg>
+
+</div>
+
+<p id="result">Nothing clicked</p>
+
+<script>
+  const shapes = document.querySelectorAll("svg > *");
+  const result = document.getElementById("result");
+
+  shapes.forEach(shape => {
+    shape.addEventListener("click", () => {
+      let name = shape.getAttribute("data-name");
+      result.innerText = name + " clicked";
+    });
+  });
+</script>
+
+</body>
+</html>

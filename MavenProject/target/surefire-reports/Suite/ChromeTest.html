@@ -57,9 +57,9 @@ function toggleAllBoxes() {
 <tr>
 <td>Tests passed/Failed/Skipped:</td><td>2/0/0</td>
 </tr><tr>
-<td>Started on:</td><td>Thu May 07 14:42:53 IST 2026</td>
+<td>Started on:</td><td>Fri May 08 10:38:50 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>30 seconds (30877 ms)</td>
+<tr><td>Total time:</td><td>52 seconds (52883 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,6 +67,99 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.actitime.tests.TC1_CreateCustomer.teardown()'><b>teardown</b><br>Test class: com.actitime.tests.TC1_CreateCustomer</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;button data-testid=&quot;popup_menu_button_profile&quot; class=&quot;components-Buttons-button--IKM9MApF components-Buttons-empty--JQnBCJHI pages-navigation-Popups-menuButtonContainer--Ee1gFLFU pages-navigation-Popups-ProfilePopup-iconTrigger--d1qKDMVL&quot; data-tip=&quot;true&quot; data-for=&quot;:rc:&quot; currentitem=&quot;false&quot;&gt;...&lt;/button&gt; is not clickable at point (1300, 12). Other element would receive the click: &lt;div class=&quot;loadingMoire atNextMount anim-fade-out&quot; style=&quot;display: flex;&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=147.0.7727.118)
+Build info: version: &apos;4.43.0&apos;, revision: &apos;dd0f534&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7546bd77035817e87db7a23a3b262e26, clickElement {id=f.C1D1188E44518239028A0237BCBAE5C0.d.7D068179721A0BF2C04C23FC3777AC63.e.394}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.118, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\Akash\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51342}, goog:processID: 11344, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51342/devtoo..., se:cdpVersion: 147.0.7727.118, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (7546bd77035817e87db7a23a3b262e26)] -&gt; xpath: //button[@data-testid=&apos;popup_menu_button_profile&apos;]]
+Session ID: 7546bd77035817e87db7a23a3b262e26
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:606)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy10.click(Unknown Source)
+	at com.actitime.utilites.BasePage.click(BasePage.java:141)
+	at com.actitime.pages.HomePage.logout(HomePage.java:33)
+	at com.actitime.utilites.BaseTest.teardown(BaseTest.java:52)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1449664175", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1449664175'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;button data-testid=&quot;popup_menu_button_profile&quot; class=&quot;components-Buttons-button--IKM9MApF components-Buttons-empty--JQnBCJHI pages-navigation-Popups-menuButtonContainer--Ee1gFLFU pages-navigation-Popups-ProfilePopup-iconTrigger--d1qKDMVL&quot; data-tip=&quot;true&quot; data-for=&quot;:rc:&quot; currentitem=&quot;false&quot;&gt;...&lt;/button&gt; is not clickable at point (1300, 12). Other element would receive the click: &lt;div class=&quot;loadingMoire atNextMount anim-fade-out&quot; style=&quot;display: flex;&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=147.0.7727.118)
+Build info: version: &apos;4.43.0&apos;, revision: &apos;dd0f534&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7546bd77035817e87db7a23a3b262e26, clickElement {id=f.C1D1188E44518239028A0237BCBAE5C0.d.7D068179721A0BF2C04C23FC3777AC63.e.394}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.118, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\Akash\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51342}, goog:processID: 11344, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51342/devtoo..., se:cdpVersion: 147.0.7727.118, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (7546bd77035817e87db7a23a3b262e26)] -&gt; xpath: //button[@data-testid=&apos;popup_menu_button_profile&apos;]]
+Session ID: 7546bd77035817e87db7a23a3b262e26
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:606)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy10.click(Unknown Source)
+	at com.actitime.utilites.BasePage.click(BasePage.java:141)
+	at com.actitime.pages.HomePage.logout(HomePage.java:33)
+	at com.actitime.utilites.BaseTest.teardown(BaseTest.java:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassConfigurations(TestMethodWorker.java:238)
+	at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassMethods(TestMethodWorker.java:223)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:137)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>1</td>
+<td>com.actitime.tests.TC1_CreateCustomer@4f18837a</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,26 +169,26 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.maven.MavenProject.AppTest.shouldAnswerWithTrue()'><b>shouldAnswerWithTrue</b><br>Test class: com.maven.MavenProject.AppTest</td>
-<td></td>
-<td>0</td>
-<td>com.maven.MavenProject.AppTest@6b927fb</td></tr>
-<tr>
 <td title='com.actitime.tests.TC1_CreateCustomer.createCustomer()'><b>createCustomer</b><br>Test class: com.actitime.tests.TC1_CreateCustomer<br/>
-<a href="#Output-146346292" onClick='toggleBox("Output-146346292", this, "Show output", "Hide output");'>Show output</a>
+<a href="#Output-1998397435" onClick='toggleBox("Output-1998397435", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-146346292" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-146346292">
+<a href="#Output-1998397435" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1998397435">
 Element clicked successfully<br/>
 Element clicked successfully<br/>
 Element clicked successfully<br/>
-Text entered : qspiders263<br/>
+Text entered : qspiders223<br/>
 Element clicked successfully<br/>
 </div>
 </td>
 <td></td>
-<td>15</td>
+<td>26</td>
 <td>com.actitime.tests.TC1_CreateCustomer@4f18837a</td></tr>
+<tr>
+<td title='com.maven.MavenProject.AppTest.shouldAnswerWithTrue()'><b>shouldAnswerWithTrue</b><br>Test class: com.maven.MavenProject.AppTest</td>
+<td></td>
+<td>0</td>
+<td>com.maven.MavenProject.AppTest@6b927fb</td></tr>
 </table><p>
 </body>
 </html>
